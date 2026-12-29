@@ -1,13 +1,13 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 /* Shown while an Xbox wireless adapter is plugged in without its firmware. We may not ship the firmware, so the user
  * downloads it from Microsoft, under Microsoft's terms, through a helper in the system image. */
 public class Gamepad.DongleBanner : Gtk.Box {
-    private const string HELPER = "/usr/libexec/oculus-xbox-firmware";
-    private const string FIRMWARE_DIR = "/var/lib/oculus/firmware";
+    private const string HELPER = "/usr/libexec/orbylis-xbox-firmware";
+    private const string FIRMWARE_DIR = "/var/lib/orbylis/firmware";
     private const string USB_DEVICES = "/sys/bus/usb/devices";
     private const string VENDOR = "045e";
     private const string[] PRODUCTS = { "02e6", "02fe", "02f9", "091e" };
@@ -25,7 +25,7 @@ public class Gamepad.DongleBanner : Gtk.Box {
             xalign = 0
         };
         var terms = new Gtk.Label (
-            _("Oculus Desktop can download it from Microsoft. By downloading you accept Microsoft’s <a href=\"%s\">Terms of Use</a>.")
+            _("Orbylis Desktop can download it from Microsoft. By downloading you accept Microsoft’s <a href=\"%s\">Terms of Use</a>.")
                 .printf ("https://www.microsoft.com/en-us/legal/terms-of-use")
         ) {
             halign = START,

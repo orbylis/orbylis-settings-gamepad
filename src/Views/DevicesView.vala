@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -41,9 +41,9 @@ public class Gamepad.DevicesView : Gtk.Box {
             shrink_end_child = false
         };
 
-        var schema_source = SettingsSchemaSource.get_default ().lookup ("io.elementary.settings", true);
+        var schema_source = SettingsSchemaSource.get_default ().lookup ("org.orbylis.settings", true);
         if (schema_source != null && schema_source.has_key ("sidebar-position")) {
-            var settings = new Settings ("io.elementary.settings");
+            var settings = new Settings ("org.orbylis.settings");
             settings.bind ("sidebar-position", paned, "position", DEFAULT);
         }
 

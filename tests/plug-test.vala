@@ -264,7 +264,7 @@ private void tear_down_plug (void* fixture) {
 }
 
 private void the_plug_is_found_by_searching () {
-    assert_cmpstr (plug.code_name, CompareOperator.EQ, "com.oculusdesktop.settings.gamepad");
+    assert_cmpstr (plug.code_name, CompareOperator.EQ, "org.orbylis.settings.gamepad");
     assert_true (plug.supported_settings.has_key ("input/gamepad"));
     var loop = new MainLoop ();
     plug.search.begin ("rumble", (obj, res) => {
@@ -331,7 +331,7 @@ private void the_firmware_download_says_how_it_went () {
     try {
         string asked;
         FileUtils.get_contents (Path.build_filename (temp_dir, "asked"), out asked);
-        assert_cmpstr (asked.strip (), CompareOperator.EQ, "/usr/libexec/oculus-xbox-firmware download");
+        assert_cmpstr (asked.strip (), CompareOperator.EQ, "/usr/libexec/orbylis-xbox-firmware download");
     } catch (FileError e) {
         error (e.message);
     }

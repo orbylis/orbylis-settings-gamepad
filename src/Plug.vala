@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -15,7 +15,7 @@ public class Gamepad.Plug : Switchboard.Plug {
 
         Object (
             category: Category.HARDWARE,
-            code_name: "com.oculusdesktop.settings.gamepad",
+            code_name: "org.orbylis.settings.gamepad",
             display_name: _("Game Controllers"),
             description: _("Check and test game controllers"),
             icon: "input-gaming",
